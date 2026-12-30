@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+
+:root { --fundo: #13131f; --cartao: #222228; --texto: #f1f0f5; --destaque: #4169e1; }
+:root[data-tema="claro"] { --fundo: #f5f3fa; --cartao: #ffffff; --texto: #1c1b29; --destaque: #2a4fc4; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--fundo); color: var(--texto); font-family: "DM Sans", system-ui, sans-serif; line-height: 1.6; overflow-x: hidden; }
+a { color: var(--destaque); }
+img { max-width: 100%; display: block; }
+section { max-width: 1200px; margin: 0 auto; padding: 4rem 1.25rem; scroll-margin-top: 4rem; }
+h2 { text-align: center; margin-bottom: 2rem; font-size: 1.8rem; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: var(--destaque); }
+
+.botao { display: inline-block; padding: 0.6rem 1.5rem; border: 1px solid var(--destaque); border-radius: 99px; background: transparent; color: var(--destaque); font: inherit; text-decoration: none; cursor: pointer; transition: translate 0.2s; }
+.botao:hover { translate: 0 -3px; }
+.cheio { background: var(--destaque); color: #fff; }

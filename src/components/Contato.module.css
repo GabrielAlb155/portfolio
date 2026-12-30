@@ -1,0 +1,14 @@
+.form { display: flex; flex-direction: column; gap: 1rem; max-width: 500px; }
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--destaque);
+  border-radius: 8px;
+  background: var(--cartao);
+  color: var(--texto);
+  font: inherit;
+}
+
+.redes { display: flex; gap: 1.5rem; margin-top: 1.5rem; }

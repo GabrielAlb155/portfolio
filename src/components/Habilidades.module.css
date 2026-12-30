@@ -1,0 +1,8 @@
+.grade { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+.card { width: 110px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 1rem 0.25rem; background: var(--cartao); border-bottom: 3px solid var(--destaque); border-radius: 20px 0 0 0; color: var(--destaque); font-size: 0.8rem; text-align: center; opacity: 0; transition: translate 0.2s; }
+.card:hover { translate: 0 -8px; }
+.visivel .card { animation: surgir 0.5s ease both; }
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

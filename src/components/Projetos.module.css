@@ -1,0 +1,19 @@
+.subtitulo { display: inline-block; margin: 1rem 0 1.5rem; font-weight: 500; border-bottom: 2px solid var(--destaque); }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+.card { position: relative; transition: scale 0.3s; }
+.capa { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #000; border-bottom: 3px solid var(--destaque); }
+.capa img { width: 100%; height: 100%; object-fit: cover; opacity: 0.35; transition: opacity 0.3s; }
+.sobrepor { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; color: #fff; text-align: center; transition: opacity 0.3s; }
+.icones { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; color: #9db4ff; font-size: 0.9rem; }
+.painel { position: absolute; top: 100%; left: 0; right: 0; padding: 1rem; background: var(--cartao); border-radius: 0 0 16px 16px; opacity: 0; visibility: hidden; transition: opacity 0.3s; }
+.links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem; }
+.card:hover, .card:focus-within { scale: 1.08; z-index: 5; }
+.card:hover img, .card:focus-within img { opacity: 1; }
+.card:hover .sobrepor, .card:focus-within .sobrepor { opacity: 0; }
+.card:hover .painel, .card:focus-within .painel { opacity: 1; visibility: visible; }
+/* Celular e tablet não têm mouse: detalhes sempre visíveis */
+@media (hover: none) {
+  .card:hover, .card:focus-within { scale: 1; }
+  .painel { position: static; opacity: 1; visibility: visible; }
+  .card:hover .sobrepor, .card:focus-within .sobrepor { opacity: 1; }
+}
